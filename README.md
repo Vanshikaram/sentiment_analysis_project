@@ -26,6 +26,28 @@ A modern web application for analyzing the sentiment of text using deep learning
 - **Frontend**: HTML, CSS, JavaScript
 - **Deployment**: Render, Gunicorn
 
+## 📸 UI Screenshots & Walkthrough
+
+### 1 Home Screen – Text Analysis
+Users can select a language, enter text, and analyze sentiment with one click.
+
+![Home Screen](screenshots/homepage.png)
+
+---
+
+### 2 Error Handling Example
+If analysis fails (e.g., backend not running), a clear error message is shown.
+
+![Analysis Error](screenshots/analysis-error.png)
+
+---
+
+### 3 Admin Dashboard
+Admin interface for model management and A/B experiment configuration.
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+
 ## Project Structure
 
 ```
